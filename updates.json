@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "roll20-t20-dbs@raul-brilhante.github.io": {
+      "updates": [
+        {
+          "version": "0.8.0",
+          "update_link": "https://github.com/raul-brilhante/roll20_tormenta20_grimoire/releases/download/v0.8.0/grimoire-t20-dbs.xpi"
+        }
+      ]
+    }
+  }
+}

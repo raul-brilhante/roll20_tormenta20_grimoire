@@ -1,11 +1,17 @@
 {
   "manifest_version": 2,
-  "name": "Roll20: Grimório do Tormenta20",
+  "name": "Roll20: Grimório do Tormenta20 (Edição DBs)",
   "version": "0.8.0",
-  "short_name": "Roll20: T20",
+  "short_name": "Roll20: T20 DBs",
   "description": "Escolha magias, habilidades e poderes na ficha! Consulte regras e equipamentos do T20 no Roll20.",
   "author": "roll20tormenta20@pyanderson.dev",
   "homepage_url": "https://roll20tormenta20.pyanderson.dev/",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "roll20-t20-dbs@raul-brilhante.github.io",
+      "update_url": "https://raw.githubusercontent.com/raul-brilhante/roll20_tormenta20_grimoire/versao-firefox/updates.json"
+    }
+  },
   "icons": {
     "16": "static/icons/16.png",
     "32": "static/icons/32.png",
