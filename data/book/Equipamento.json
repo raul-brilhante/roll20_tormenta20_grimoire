@@ -314,6 +314,17 @@
             },
             {
               "type": "folder",
+              "name": "Bestiário de Arton",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Machado de Lenha",
+                  "description": "Uma ferramenta comum. Sua lâmina projetada para cortar madeira rígida é capaz de ignorar 5 pontos de RD de objetos e construtos."
+                }
+              ]
+            },
+            {
+              "type": "folder",
               "name": "Deuses de Arton",
               "items": [
                 {
@@ -2297,6 +2308,17 @@
                 },
                 {
                   "type": "folder",
+                  "name": "Bestiário de Arton",
+                  "items": [
+                    {
+                      "type": "item",
+                      "name": "Línguas Amaldiçoadas",
+                      "description": "Estas línguas esbranquiçadas só podem ser obtidas do cadáver de uma fera-da-desgraça e não podem ser fabricadas normalmente. Uma língua amaldiçoada fornece +2 na CD de magias de necromancia e, se usada para lançar Rogar Maldição, também diminui seu custo em –2 PM."
+                    }
+                  ]
+                },
+                {
+                  "type": "folder",
                   "name": "Deuses de Arton",
                   "items": [
                     {
@@ -2682,6 +2704,22 @@
                 },
                 {
                   "type": "folder",
+                  "name": "Bestiário de Arton",
+                  "items": [
+                    {
+                      "type": "item",
+                      "name": "Bomba Óssea",
+                      "description": "Um frasco com uma mistura de veneno e farelo de osso. Para usá-lo, você gasta uma ação padrão e o arremessa em um ponto em alcance curto. Criaturas a até 3m desse ponto perdem 4d4 pontos de vida por veneno e ficam sangrando (Fortitude CD Des reduz à metade e evita a condição)."
+                    },
+                    {
+                      "type": "item",
+                      "name": "Veneno Ósseo",
+                      "description": "Este veneno de pó ósseo é fabricado a partir de uma combinação de técnicas e habilidades inatas dos driggs, por isso não pode ser produzido por outros alquimistas. A poeira fina de ossos tratados corrói as fossas nasais e causa sangramentos terríveis. Inalação, perde 4d4 PV e fica sangrando (perde 2d4 PV)."
+                    }
+                  ]
+                },
+                {
+                  "type": "folder",
                   "name": "Heróis de Arton",
                   "items": [
                     {
@@ -2929,6 +2967,17 @@
                       "type": "item",
                       "name": "Macarrão de Caravana",
                       "description": "Recebe +2 em testes de Fortitude contra marcha forçada e em testes contra o perigo complexo jornada pelos ermos."
+                    }
+                  ]
+                },
+                {
+                  "type": "folder",
+                  "name": "Bestiário de Arton",
+                  "items": [
+                    {
+                      "type": "item",
+                      "name": "Mel de Abelha-Grifo",
+                      "description": "Capaz de durar indefinidamente, este mel é muito valorizado por seu sabor e suas propriedades energéticas. Uma porção funciona como um prato especial (Tormenta20, p. 162) que aumenta seu limite de PM em +2."
                     }
                   ]
                 },
@@ -4041,6 +4090,27 @@
                   "type": "item",
                   "name": "Vidro Selentino",
                   "description": "As peças de vidro selentino são muito caras e dificilmente seus custos caberão nos bolsos de aventureiros iniciantes. Porém, caso tenham sucesso nas negociações com Orendir e consigam reunir seus recursos, talvez consigam adquirir um deles.\nEsse material especial pode ser usado para armas corpo a corpo, escudos e itens esotéricos. É um vidro tão resistente quanto o aço, mas transparente e muito bonito. O custo adicional por um item de vidro selentino é +T$ 600.\n\nArma. Engana o inimigo com sua transparência, fornecendo +5 em testes de Enganação para fintar com armas corpo a corpo.\n\nEscudo. Permite estudar o inimigo, fornecendo +1 na margem de ameaça contra um inimigo que tenha realizado um ataque corpo a corpo contra o usuário nessa rodada ou na rodada anterior.\n\nEsotérico. Serve como lente, concedendo +5 em testes de Misticismo para detectar magia."
+                }
+              ]
+            },
+            {
+              "type": "folder",
+              "name": "Bestiário de Arton",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Carapaça de Ankthyr",
+                  "description": "Carapaças de ankhtyr podem ser usadas para fabricar armaduras resistentes e com pouco peso. Entretanto, apenas armaduras de placas, como couraça, meia armadura, armadura de placas ou armadura de quitina (descrita em Ameaças de Arton, p. 395) e escudos podem ser fabricados com esse material especial. Por sua dificuldade de obtenção, carapaças de ankthyr são encontradas apenas com comerciantes especializados; uma peça de carapaça de ankthyr vale T$ 2.000. Armadura e Escudo. Armadura leve e escudo (exigem uma peça): RD 1. Armadura pesada (exige três peças): RD 2."
+                },
+                {
+                  "type": "item",
+                  "name": "Cera de Abelha-Grifo",
+                  "description": "Usada para construir paredes e corredores no interior das colmeias, esta cera pode ser trabalhada em um material leve, resistente e silencioso. Ela é um material especial que pode ser empregado em armaduras leves e escudos. Itens feitos desta cera não aplicam sua penalidade de armadura em Furtividade. +T$ 1.500."
+                },
+                {
+                  "type": "item",
+                  "name": "Osso Entalhado",
+                  "description": "Ossos especialmente tratados pelos driggs.\n• Arma. Um veneno aplicado na arma não desaparece ao fim da cena (ele ainda acaba ao acertar um ataque). +T$ 300.\n• Armadura e Escudo. Você pode aplicar uma dose de veneno de contato no item como se fosse uma arma. Quando uma criatura faz um ataque corpo a corpo contra você, você pode gastar esse veneno para aplicá-lo nesse atacante. +T$ 300.\n• Esotérico. Você pode aplicar uma dose de veneno de contato no item como se fosse uma arma. Quando usa uma magia de necromancia em uma única criatura, você pode gastar esse veneno para aplicá-lo nesse alvo. +T$ 300."
                 }
               ]
             },

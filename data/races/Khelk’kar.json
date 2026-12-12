@@ -1,0 +1,38 @@
+{
+    "name": "Khelk’kar",
+    "displacement": 12,
+    "size": "Grande",
+    "attributes": [
+      {
+        "attr": "for",
+        "mod": 2
+      },
+      {
+        "attr": "con",
+        "mod": 1
+      },
+      {
+        "attr": "car",
+        "mod": -2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fera das Sanguinárias",
+        "description": "Você é uma criatura do tipo monstro e recebe imunidade a veneno e visão no escuro."
+      },
+      {
+        "name": "Ferrão",
+        "description": "Você possui uma arma natural de ferrão (dano 1d6, crítico x2, perfuração, mais veneno). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com esse ferrão. O veneno do ferrão causa perda de 1d6 PV."
+      },
+      {
+        "name": "Pinças",
+        "description": "Você possui duas pinças no lugar das mãos. Elas não permitem empunhar itens, mas você ainda pode manipulá-los de outras formas. Se a ação requerer um teste, porém, você sofre –2 nele. Além disso, se ambas as pinças estiverem livres, você pode usá-las como uma única arma natural (dano 1d10, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com as pinças."
+      },
+      {
+        "name": "Anatomia Incomum",
+        "description": "Seu tamanho é Grande, seu deslocamento é 12m e você recebe deslocamento de escalada igual ao deslocamento terrestre. Entretanto, não pode vestir itens, a menos que sejam mágicos ou adaptados para você (o que demora um dia e custa 50% do preço do item, sem contar melhorias)."
+      }
+    ]
+  }
+  
