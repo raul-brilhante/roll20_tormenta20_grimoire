@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
-  "name": "Roll20: Grimório do Tormenta20 (Edição DBs)",
+  "name": "Roll20: Grimório do Tormenta20 (raul-brilhante)",
   "version": "0.8.0",
-  "short_name": "Roll20: T20 DBs",
+  "short_name": "Roll20: T20 raul",
   "description": "Escolha magias, habilidades e poderes na ficha! Consulte regras e equipamentos do T20 no Roll20.",
   "author": "roll20tormenta20@pyanderson.dev",
   "homepage_url": "https://roll20tormenta20.pyanderson.dev/",
