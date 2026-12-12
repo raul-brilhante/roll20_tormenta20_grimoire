@@ -1,0 +1,33 @@
+{
+  "name": "Drigg",
+  "displacement": 6,
+  "size": "Pequeno",
+  "attributes": [
+    {
+      "attr": "des",
+      "mod": 2
+    },
+    {
+      "attr": "sab",
+      "mod": 1
+    },
+    {
+      "attr": "for",
+      "mod": -1
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Arsenal Primitivo",
+      "description": "A CD para resistir aos venenos usados por você aumenta em +2 e você trata todas as armas armas primitivas (sem custo em T$, como bordão) ou de osso entalhado como ágeis."
+    },
+    {
+      "name": "Faro",
+      "description": "Você tem olfato apurado. Contra inimigos em alcance curto que não possa perceber, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha."
+    },
+    {
+      "name": "Ribeirinho Diminuto",
+      "description": "Seu tamanho é Pequeno e seu deslocamento é 6m. Você recebe deslocamento de natação igual ao seu deslocamento terrestre e não sofre redução em deslocamento por terreno difícil natural."
+    }
+  ]
+}

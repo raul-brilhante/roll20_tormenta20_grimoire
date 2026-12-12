@@ -98,6 +98,18 @@
       "grip": "Uma Mão"
     },
     {
+      "name": "Machado de lenha",
+      "price": "T$ 15",
+      "damage": "1d6",
+      "critical": "x3",
+      "range": "—",
+      "damageType": "Corte",
+      "spaces": "1",
+      "proficiency": "Armas Simples",
+      "purpose": "Corpo a Corpo",
+      "grip": "Uma Mão"
+    },
+    {
       "name": "Bordão",
       "price": "—",
       "damage": "1d6/1d6",

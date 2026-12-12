@@ -1430,6 +1430,12 @@
       "category": "Alquímicos — Catalisadores"
     },
     {
+      "name": "Língua amaldiçoada",
+      "price": "T$ 150",
+      "spaces": "0,5",
+      "category": "Alquímicos — Catalisadores"
+    },
+    {
       "name": "Líquen lilás",
       "price": "T$ 30",
       "spaces": "0,5",
@@ -1556,6 +1562,12 @@
       "category": "Alquímicos — Venenos"
     },
     {
+      "name": "Bomba óssea",
+      "price": "T$ 30",
+      "spaces": "0,5",
+      "category": "Alquímicos — Venenos"
+    },
+    {
       "name": "Bruma sonolenta",
       "price": "T$ 150",
       "spaces": "0,5",
@@ -1648,6 +1660,12 @@
     {
       "name": "Veneno batráquio",
       "price": "T$ 30",
+      "spaces": "0,5",
+      "category": "Alquímicos - Venenos"
+    },
+    {
+      "name": "Veneno ósseo",
+      "price": "T$ 20",
       "spaces": "0,5",
       "category": "Alquímicos - Venenos"
     },
@@ -1901,6 +1919,12 @@
       "name": "Manjar de sombras",
       "price": "T$ 20",
       "spaces": "—",
+      "category": "Alimentação — Pratos Especiais"
+    },
+    {
+      "name": "Mel de abelha-grifo",
+      "price": "T$ 43",
+      "spaces": "0,5",
       "category": "Alimentação — Pratos Especiais"
     },
     {
