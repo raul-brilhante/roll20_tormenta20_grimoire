@@ -2255,6 +2255,11 @@
           "items": [
             {
               "type": "item",
+              "name": "Broche de Heron",
+              "description": "O Broche de Heron é um acessório de T$ 60.000. Ele concede imunidade a efeitos de medo e redução de dano psíquico 20. O broche funciona emprestando ao usuário toda a coragem que reside no coração do kobold corajoso."
+            },
+            {
+              "type": "item",
               "name": "Cetro do Poder Usurpado",
               "description": "Esse cetro se parece com a pata de um dragão segurando um orbe em sua extremidade. Quando o empunha, você pode usar o poder Raio Arcano (CD seu atributo-chave de magias ou Car); se já o possuir, em vez disso cada dado de dano aumenta em um passo.\nO cetro concede habilidades adicionais conforme sua ligação com dragões. Se você for um devoto de Kallyadranoch, pode usar também o poder Raio Elemental; se já o possuir, em vez disso seu custo é reduzido a 0 PM. Se for um kallyanach, o dano do seu Raio Arcano aumenta em 1 passo adicional e, se você for um feiticeiro de linhagem dracônica, a CD para resistir ao seu Raio aumenta em +2. Acessório menor, T$ 9.000."
             },
